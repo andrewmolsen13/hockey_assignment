@@ -74,9 +74,6 @@ max_pct = team_df.loc[team_df["Win_Pct"].idxmax()]
 
 max_diff = team_df.loc[team_df["Goal_Diff"].idxmax()]
 
-
-
-
 print()
 print(f"{total_records} records scraped")
 print(f"{winning_records} teams had winning seasons between 1990 and 2011")
