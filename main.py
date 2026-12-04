@@ -64,3 +64,22 @@ team_df = pd.DataFrame(team_data)
 
 team_df.to_csv("team_seasons.csv", index = False)
 
+total_records = team_df["Team"].count()
+
+winning_records = team_df.loc[team_df["Winning_Record?"] == True]["Team"].count()
+
+max_wins = team_df.loc[team_df["Wins"].idxmax()]
+
+max_pct = team_df.loc[team_df["Win_Pct"].idxmax()]
+
+max_diff = team_df.loc[team_df["Goal_Diff"].idxmax()]
+
+
+
+
+print()
+print(f"{total_records} records scraped")
+print(f"{winning_records} teams had winning seasons between 1990 and 2011")
+print(f"The {max_wins["Team"]} won the most games in a single season with {max_wins["Wins"]} wins in {max_wins["Year"]}")
+print(f"The {max_pct["Team"]} had the highest winning percentage at {max_pct["Win_Pct"]} in {max_pct["Year"]}")
+print(f"The {max_diff["Team"]} had the highest goal differential at {max_diff["Goal_Diff"]} in {max_diff["Year"]}")
