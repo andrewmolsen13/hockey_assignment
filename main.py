@@ -62,7 +62,7 @@ for team in teams:
 
 team_df = pd.DataFrame(team_data)
 
-team_df.to_csv("team_seasons.csv", index = False)
+team_df.to_csv("hockey_team_statistics.csv", index = False)
 
 total_records = team_df["Team"].count()
 
